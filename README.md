@@ -1,10 +1,15 @@
 # telegram-reg-date
 Predict Telegram account creation date from its numeric ID.
 
-[🇷🇺 Russian](README_RU.md)
+[🇷🇺 Russian README](README_RU.md)
 
-`scrape.py` collects real registration dates from your Telegram dialogs into `dataset.json`. ("FirstName joined Telegram" messages)
-`TelegramRegDate.py` uses that dataset to predict the date for any other user ID. (lib)
+[☕ Buy me a coffee](https://t.me/xrocket?start=inv_SRAOIRsSoUUH68F)
+
+---
+
+[`scrape.py`](scrape.py) collects real registration dates from your Telegram dialogs into `dataset.json`. («first_name joined Telegram» messages)
+
+[`TelegramRegDate.py`](TelegramRegDate.py) uses that dataset to predict the date for any other user ID. (lib)
 
 ## Install
 
