@@ -5,6 +5,7 @@ Predict Telegram account creation date from its numeric ID.
 
 [☕ Buy me a coffee](https://t.me/xrocket?start=inv_SRAOIRsSoUUH68F)
 
+[🌐 Try in browser](https://lozeep.github.io/telegram-reg-date/public/index.html)
 ---
 
 [`scrape.py`](scrape.py) collects real registration dates from your Telegram dialogs into `dataset.json`. («first_name joined Telegram» messages)
