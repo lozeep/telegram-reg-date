@@ -77,10 +77,6 @@ dataset, its exact date is returned.
 
 the `dataset.json` file is loaded, and the data is sorted by ID. if the ID is found, the registration date is returned. if not, the `k` (default is 10) nearest IDs are identified, and the median of their corresponding dates is returned. since Telegram IDs increase over time, IDs that are close to one another also have dates that are close. using the median helps reduce the impact of outliers.
 
-# Current dataset:
-**2339 points**
-
-
 ## Notes
 
 - The more chats you scrape, the better the predictions get.
