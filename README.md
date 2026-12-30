@@ -67,7 +67,7 @@ custom dataset path or neighbour count:
 
 ```python
 model = TelegramRegDate("other_dataset.json", k=20)
-model.predict(8000000000, k=5)
+model.predict(8000000000, k=20)
 ```
 
 `predict(user_id)` returns a `"YYYY-MM-DD"` string. If the ID is already in the
