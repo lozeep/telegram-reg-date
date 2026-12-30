@@ -6,7 +6,7 @@ from pathlib import Path
 DATASET_PATH = Path(__file__).with_name("dataset.json")
 
 class TelegramRegDate:
-    def __init__(self, dataset_path=DATASET_PATH, k=10):
+    def __init__(self, dataset_path=DATASET_PATH, k=20):
         self.dataset_path = Path(dataset_path)
         self.k = k
         self.ids = []
@@ -79,7 +79,7 @@ class TelegramRegDate:
         return date.fromordinal(predicted).isoformat()
 
 
-def predict(user_id, dataset_path=DATASET_PATH, k=10):
+def predict(user_id, dataset_path=DATASET_PATH, k=20):
     return TelegramRegDate(dataset_path, k=k).predict(user_id)
 
 
